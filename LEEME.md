@@ -10,7 +10,7 @@ Todo está en `config.js`:
 - `tiktok`: perfil real de TikTok.
 - `bloques`, `diasCerrados`, `fechasCerradas` (festivos 2027 ya cargados) y `ocupados` para bloquear horarios ya tomados.
 
-Los precios y descripciones están en `index.html`, en las listas de "Faciales y cosmiatría" y "Pestañas y cejas". El selector de la agenda se arma solo a partir de esas listas.
+Los tratamientos (precios, duración, detalle y paquetes) están en `tools/tratamientos.py`. Después de editarlos se corre `python3 tools/tratamientos.py` y se regenera la sección en `index.html`. El selector de la agenda se arma solo a partir de esa sección.
 
 ## Cómo funciona la agenda
 
@@ -21,9 +21,9 @@ Los precios y descripciones están en `index.html`, en las listas de "Faciales y
 
 ## Pendientes de material
 
-- Foto real de la profesional en cabina (sección "Primero entiendo tu piel").
+- Las fotos y la secuencia de la sesión salen de las publicaciones de Instagram de Ana (@amskinhealth_). Conviene reemplazarlas por los originales en alta resolución, sobre todo `img/limpieza.webp`, que viene de un reel en baja calidad.
 - Número de WhatsApp, usuario de TikTok y precios definitivos.
 
 ## Movimiento
 
-`motion.js` usa GSAP + ScrollTrigger + SplitText (en `vendor/`). La pieza protagonista es el ojo que se dibuja en el hero; el resto es sutil. Todo se apaga con `prefers-reduced-motion`.
+La pieza protagonista es "Una sesión, de cerca": 109 cuadros del reel de Ana (`seq/`, 1,9 MB, se cargan solo al acercarse a la sección) que avanzan con el scroll en un canvas. En celular usa la mitad de los cuadros. `motion.js` (GSAP + ScrollTrigger + SplitText, en `vendor/`) solo anima la entrada del hero y la foto de la cabina. Todo se apaga con `prefers-reduced-motion`.

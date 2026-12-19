@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AM Skin Health · Cosmetología, cosmiatría y pestañas en Tunja</title>
-<meta name="description" content="Cosmetóloga cosmiatra y lashista en Tunja, Boyacá. Limpiezas faciales, control de acné, peeling, microagujas, lifting y extensiones de pestañas. Agenda tu cita en línea.">
+<meta name="description" content="Ana Meraz, cosmetóloga cosmiatra y lashista en Tunja, Boyacá. Limpiezas faciales, control de acné, peeling, microagujas, lifting y extensiones de pestañas. Agenda tu cita en línea.">
 <meta name="theme-color" content="#1E3530">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="site.webmanifest">
@@ -14,6 +14,8 @@
 <meta property="og:locale" content="es_CO">
 <link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/brocha.webp" as="image" type="image/webp">
+<meta property="og:image" content="img/og.jpg">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BeautySalon","name":"AM Skin Health","description":"Cosmetología, cosmiatría y diseño de pestañas","areaServed":"Tunja, Boyacá","address":{"@type":"PostalAddress","addressLocality":"Tunja","addressRegion":"Boyacá","addressCountry":"CO"},"priceRange":"$$","openingHours":["Mo-Sa 08:00-12:00","Mo-Sa 14:00-18:00"]}
@@ -25,206 +27,397 @@
 <header class="nav" id="nav">
   <a class="logo" href="#inicio" aria-label="AM Skin Health, inicio">AM <em>Skin Health</em></a>
   <nav class="nav-links" aria-label="Principal">
-    <a href="#piel">Piel</a>
-    <a href="#mirada">Pestañas</a>
-    <a href="#cita">Tu cita</a>
-    <a href="#preguntas">Preguntas</a>
+    <a href="#mejorar">Tratamientos</a>
+    <a href="#sesion">La sesión</a>
+    <a href="#ana">Sobre Ana</a>
   </nav>
   <button class="btn btn-solid btn-sm" type="button" data-agendar>Agendar cita</button>
 </header>
 
 <main id="contenido">
 
-<!-- HERO -->
-<section class="hero" id="inicio">
-  <div class="hero-copy">
-    <p class="hero-meta">Tunja, Boyacá</p>
-    <h1 class="hero-title" id="hero-title">Piel sana y una mirada que sigue siendo la tuya.</h1>
-    <p class="hero-lead">Soy cosmetóloga cosmiatra y lashista. Antes de cada tratamiento reviso tu piel, te explico qué vamos a hacer y por qué, y te dejo una rutina sencilla para casa.</p>
-    <div class="hero-actions">
-      <button class="btn btn-solid" type="button" data-agendar>Agendar cita</button>
-      <a class="btn btn-line" href="#piel">Ver tratamientos y precios</a>
-    </div>
-  </div>
 
-  <figure class="hero-art" aria-hidden="true">
-    <div class="arch">
-      <svg class="eye" viewBox="0 0 400 360" fill="none">
-        <path class="brow" d="M86 128C140 92 236 84 318 112C326 115 330 121 326 124C246 104 150 108 92 136C84 139 80 132 86 128Z"/>
-        <path class="lid" d="M70 200Q200 262 330 200"/>
-        <path class="crease" d="M98 176Q200 214 306 172"/>
-        <g class="lashes">
-          <path class="lash" d="M101.2 213.1Q96.5 230.6 83.6 238.8"/>
-          <path class="lash" d="M114.2 217.5Q110.0 237.5 97.0 248.7"/>
-          <path class="lash" d="M127.2 221.3Q124.0 243.9 111.4 258.2"/>
-          <path class="lash" d="M140.2 224.4Q138.6 249.5 126.9 266.8"/>
-          <path class="lash" d="M153.2 227.0Q153.7 254.2 143.5 274.2"/>
-          <path class="lash" d="M166.2 228.9Q157.4 256.4 161.0 280.1"/>
-          <path class="lash" d="M179.2 230.2Q173.2 259.8 179.2 284.1"/>
-          <path class="lash" d="M192.2 230.9Q189.4 261.8 197.9 286.0"/>
-          <path class="lash" d="M205.2 231.0Q205.6 262.3 216.7 285.8"/>
-          <path class="lash" d="M218.2 230.4Q221.8 261.4 235.1 283.4"/>
-          <path class="lash" d="M231.2 229.2Q239.8 264.0 256.9 288.1"/>
-          <path class="lash" d="M244.2 227.4Q255.7 260.1 274.6 281.4"/>
-          <path class="lash" d="M257.2 225.0Q271.0 254.9 291.1 273.2"/>
-          <path class="lash" d="M270.2 222.0Q285.5 248.8 306.3 263.7"/>
-          <path class="lash" d="M283.2 218.3Q299.4 241.9 320.2 253.3"/>
-          <path class="lash" d="M296.2 214.0Q312.7 234.4 332.9 242.5"/>
-          <path class="lash" d="M309.2 209.1Q325.5 226.5 344.7 231.5"/>
-        </g>
-      </svg>
-    </div>
+
+<!-- HERO: una sola letra de lado a lado, la foto encima del título -->
+<section class="hero" id="inicio">
+  <p class="hero-corner hc-tl">Ana Meraz<br><span>Cosmetóloga y cosmiatra</span></p>
+  <p class="hero-corner hc-tr">Tunja, Boyacá<br><span>Lunes a sábado, con cita</span></p>
+
+  <h1 class="hero-word"><span class="sr-only">AM Skin Health: cosmetología y cosmiatría en Tunja</span>
+    <span class="hw hw-1" aria-hidden="true">Skin</span>
+    <span class="hw hw-2" aria-hidden="true">Health</span>
+  </h1>
+
+  <figure class="hero-photo">
+    <img src="img/brocha.webp" alt="Ana aplicando una mascarilla con brocha durante un facial" width="900" height="1200" fetchpriority="high">
   </figure>
 
-  <dl class="hero-facts">
-    <div><dt>Atención</dt><dd>Lunes a sábado, de 8:00 a 12:00 y de 2:00 a 6:00 p. m.</dd></div>
-    <div><dt>Citas</dt><dd>Bloques de 2 horas, una clienta a la vez</dd></div>
-    <div><dt>Ubicación</dt><dd>Tunja. La dirección te llega por WhatsApp al confirmar</dd></div>
-  </dl>
-</section>
-
-<!-- ENFOQUE -->
-<section class="enfoque" aria-labelledby="enfoque-title">
-  <div class="enfoque-photo">
-    <div class="photo-slot" data-reveal-arch>
-      <span>Foto de la profesional<br>en cabina</span>
+  <div class="hero-foot">
+    <p class="hero-lead">Faciales con diagnóstico, aparatología y un plan pensado para tu piel. Tú llegas, te acuestas y descansas; yo me ocupo del resto.</p>
+    <div class="hero-actions">
+      <button class="btn btn-solid" type="button" data-agendar>Agendar cita</button>
+      <a class="btn btn-line" href="#mejorar">Ver tratamientos</a>
     </div>
   </div>
-  <div class="enfoque-copy">
-    <h2 id="enfoque-title">Primero entiendo tu piel. Después elegimos el tratamiento.</h2>
-    <p>La cosmiatría trabaja la piel desde lo que necesita: grasa, manchas, sensibilidad, poros, líneas de expresión. Por eso tu primera cita empieza con una valoración, revisamos lo que usas en casa y acordamos un plan realista, sin venderte sesiones que no necesitas.</p>
-    <p>En pestañas el criterio es el mismo: diseño según la forma de tu ojo y el estado de tu pestaña natural, para que el resultado se vea bien y tu pestaña siga sana.</p>
-    <ul class="enfoque-list">
-      <li>Productos de uso profesional y material desechable por clienta.</li>
-      <li>Aparatología según el protocolo, nunca por relleno.</li>
-      <li>Seguimiento por WhatsApp después de cada sesión.</li>
-    </ul>
+</section>
+
+<!-- SELECTOR POR PREOCUPACIÓN -->
+<section class="concern" id="mejorar" aria-labelledby="mejorar-title">
+  <div class="concern-inner">
+    <h2 id="mejorar-title" class="concern-q">¿Qué te gustaría mejorar?</h2>
+    <!-- TRATAMIENTOS:INICIO -->
+<div class="concern-tabs" role="tablist" aria-label="¿Qué te gustaría mejorar?">
+  <button class="concern-tab" role="tab" id="tab-acne" aria-controls="panel-acne" aria-selected="true" tabindex="0" data-color="#5C6A4C" data-tone="dark">Acné y poros</button>
+  <button class="concern-tab" role="tab" id="tab-manchas" aria-controls="panel-manchas" aria-selected="false" tabindex="-1" data-color="#8A4E3F" data-tone="dark">Manchas</button>
+  <button class="concern-tab" role="tab" id="tab-firmeza" aria-controls="panel-firmeza" aria-selected="false" tabindex="-1" data-color="#C9B394" data-tone="light">Firmeza y líneas</button>
+  <button class="concern-tab" role="tab" id="tab-luz" aria-controls="panel-luz" aria-selected="false" tabindex="-1" data-color="#B4C2AC" data-tone="light">Piel apagada</button>
+  <button class="concern-tab" role="tab" id="tab-mirada" aria-controls="panel-mirada" aria-selected="false" tabindex="-1" data-color="#1E3530" data-tone="dark">Pestañas y cejas</button>
+</div>
+<div class="concern-panel" role="tabpanel" id="panel-acne" aria-labelledby="tab-acne">
+  <div class="cp-intro">
+    <figure class="cp-photo"><img src="img/limpieza.webp" alt="Limpieza facial en cabina" loading="lazy" decoding="async" width="600" height="750"></figure>
+    <h3 class="cp-title">Una piel con acné necesita constancia, no castigo.</h3>
+    <p class="cp-text">Trabajamos por sesiones: limpiamos, desinflamamos y regulamos la grasa sin resecar. Entre cita y cita te explico qué usar en casa.</p>
+  </div>
+  <ul class="cp-list">
+    <li class="tr">
+      <div class="tr-main"><h4>Limpieza facial profunda</h4><span class="tr-time">90 min</span></div>
+      <span class="tr-price">$95.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-acne-limpieza">Detalle</button>
+      <div class="tr-detail" id="det-acne-limpieza" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Piel grasa o mixta, poros abiertos, puntos negros o piel que se siente congestionada.</dd>
+          <dt>Incluye</dt><dd>Desmaquillado, limpieza, exfoliación, vapor, extracción, alta frecuencia, mascarilla, sérum y protector solar.</dd>
+          <dt>Resultado</dt><dd>Piel limpia, desinflamada y con los poros más cerrados. Ideal repetir cada 4 a 6 semanas.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $340.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Limpieza facial profunda">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Control de acné</h4><span class="tr-time">90 min</span></div>
+      <span class="tr-price">$110.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-acne-acne">Detalle</button>
+      <div class="tr-detail" id="det-acne-acne" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Acné activo leve o moderado, brotes frecuentes y exceso de grasa.</dd>
+          <dt>Incluye</dt><dd>Limpieza, extracción cuidadosa, alta frecuencia, activos seborreguladores y calmantes, mascarilla y protector solar.</dd>
+          <dt>Resultado</dt><dd>Menos inflamación y brotes con el paso de las sesiones. Se acompaña de una rutina sencilla en casa.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $390.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Control de acné">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Peeling suave para marcas</h4><span class="tr-time">60 min</span></div>
+      <span class="tr-price">$130.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-acne-peeling-marcas">Detalle</button>
+      <div class="tr-detail" id="det-acne-peeling-marcas" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Marcas rojas u oscuras que dejó el acné y textura irregular.</dd>
+          <dt>Incluye</dt><dd>Valoración, preparación de la piel, peeling químico según tu tolerancia, mascarilla calmante y protector solar.</dd>
+          <dt>Resultado</dt><dd>Marcas más claras y textura más pareja. Requiere protector solar estricto entre sesiones.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $460.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Peeling suave para marcas">Agendar este tratamiento</button>
+      </div>
+    </li>
+  </ul>
+</div>
+<div class="concern-panel" role="tabpanel" id="panel-manchas" aria-labelledby="tab-manchas" hidden>
+  <div class="cp-intro">
+    <figure class="cp-photo"><img src="img/brocha-2.webp" alt="Aplicación de mascarilla con brocha" loading="lazy" decoding="async" width="600" height="750"></figure>
+    <h3 class="cp-title">Las manchas se tratan con paciencia y protector solar.</h3>
+    <p class="cp-text">Primero vemos de dónde vienen: sol, acné o cambios hormonales. Según eso elegimos peeling, microagujas o activos despigmentantes.</p>
+  </div>
+  <ul class="cp-list">
+    <li class="tr">
+      <div class="tr-main"><h4>Peeling despigmentante</h4><span class="tr-time">60 min</span></div>
+      <span class="tr-price">$130.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-manchas-peeling">Detalle</button>
+      <div class="tr-detail" id="det-manchas-peeling" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Manchas por sol, melasma leve o tono disparejo.</dd>
+          <dt>Incluye</dt><dd>Limpieza, peeling con activos despigmentantes, mascarilla calmante y protector solar.</dd>
+          <dt>Resultado</dt><dd>Tono más uniforme de forma gradual. Se trabaja por protocolo y con valoración previa.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $460.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Peeling despigmentante">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Microagujas con despigmentantes</h4><span class="tr-time">90 min</span></div>
+      <span class="tr-price">$180.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-manchas-dermapen-manchas">Detalle</button>
+      <div class="tr-detail" id="det-manchas-dermapen-manchas" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Manchas persistentes, marcas de acné y piel opaca.</dd>
+          <dt>Incluye</dt><dd>Limpieza, anestésico tópico, microagujas (dermapen) con agujas estériles, activos despigmentantes, mascarilla y protector solar.</dd>
+          <dt>Resultado</dt><dd>Mejor absorción de los activos, manchas más claras y piel más luminosa.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $640.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Microagujas con despigmentantes">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Facial luminosidad con vitamina C</h4><span class="tr-time">75 min</span></div>
+      <span class="tr-price">$120.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-manchas-vitc">Detalle</button>
+      <div class="tr-detail" id="det-manchas-vitc" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Piel apagada, grisácea o con manchas superficiales.</dd>
+          <dt>Incluye</dt><dd>Limpieza, exfoliación, ampolla de vitamina C con aparatología, mascarilla, sérum y protector solar.</dd>
+          <dt>Resultado</dt><dd>Piel más luminosa y con tono más parejo desde la primera sesión.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $430.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Facial luminosidad con vitamina C">Agendar este tratamiento</button>
+      </div>
+    </li>
+  </ul>
+</div>
+<div class="concern-panel" role="tabpanel" id="panel-firmeza" aria-labelledby="tab-firmeza" hidden>
+  <div class="cp-intro">
+    <figure class="cp-photo"><img src="img/manos.webp" alt="Masaje facial con las manos" loading="lazy" decoding="async" width="600" height="750"></figure>
+    <h3 class="cp-title">Firmeza y líneas finas, sin cambiar tus facciones.</h3>
+    <p class="cp-text">Estimulamos colágeno con radiofrecuencia y microagujas. Los cambios son graduales y se notan en la textura y en la firmeza.</p>
+  </div>
+  <ul class="cp-list">
+    <li class="tr">
+      <div class="tr-main"><h4>Antiedad con radiofrecuencia</h4><span class="tr-time">90 min</span></div>
+      <span class="tr-price">$160.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-firmeza-rf">Detalle</button>
+      <div class="tr-detail" id="det-firmeza-rf" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Flacidez leve, líneas de expresión y pérdida de firmeza en rostro y cuello.</dd>
+          <dt>Incluye</dt><dd>Limpieza, exfoliación, radiofrecuencia facial, activos reafirmantes, masaje, mascarilla y protector solar.</dd>
+          <dt>Resultado</dt><dd>Piel más firme y con mejor textura. Los cambios se notan de forma progresiva.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $570.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Antiedad con radiofrecuencia">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Microagujas (dermapen)</h4><span class="tr-time">90 min</span></div>
+      <span class="tr-price">$180.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-firmeza-dermapen">Detalle</button>
+      <div class="tr-detail" id="det-firmeza-dermapen" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Líneas finas, poros abiertos, cicatrices leves y textura irregular.</dd>
+          <dt>Incluye</dt><dd>Limpieza, anestésico tópico, microagujas con agujas estériles, sérum regenerador, mascarilla y protector solar.</dd>
+          <dt>Resultado</dt><dd>Estimula colágeno: piel más lisa, firme y luminosa con las sesiones.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $640.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Microagujas (dermapen)">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Hidratación profunda</h4><span class="tr-time">90 min</span></div>
+      <span class="tr-price">$140.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-firmeza-hidra">Detalle</button>
+      <div class="tr-detail" id="det-firmeza-hidra" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Piel seca, deshidratada, tirante o sensible.</dd>
+          <dt>Incluye</dt><dd>Limpieza, hidrodermoabrasión, ácido hialurónico con aparatología, mascarilla, sérum, crema y protector solar.</dd>
+          <dt>Resultado</dt><dd>Piel jugosa, suave y descansada desde la primera sesión.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $500.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Hidratación profunda">Agendar este tratamiento</button>
+      </div>
+    </li>
+  </ul>
+</div>
+<div class="concern-panel" role="tabpanel" id="panel-luz" aria-labelledby="tab-luz" hidden>
+  <div class="cp-intro">
+    <figure class="cp-photo"><img src="img/mascarilla.webp" alt="Mascarilla facial y masaje" loading="lazy" decoding="async" width="600" height="750"></figure>
+    <h3 class="cp-title">Para la piel cansada, opaca o tirante.</h3>
+    <p class="cp-text">Hidratación profunda, masaje y una mascarilla elegida para tu tipo de piel. Sales con la piel descansada, y tú también.</p>
+  </div>
+  <ul class="cp-list">
+    <li class="tr">
+      <div class="tr-main"><h4>Hidratación profunda</h4><span class="tr-time">90 min</span></div>
+      <span class="tr-price">$140.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-luz-hidra">Detalle</button>
+      <div class="tr-detail" id="det-luz-hidra" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Piel seca, deshidratada, tirante o sensible.</dd>
+          <dt>Incluye</dt><dd>Limpieza, hidrodermoabrasión, ácido hialurónico con aparatología, mascarilla, sérum, crema y protector solar.</dd>
+          <dt>Resultado</dt><dd>Piel jugosa, suave y descansada desde la primera sesión.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $500.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Hidratación profunda">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Limpieza + masaje relajante</h4><span class="tr-time">2 h</span></div>
+      <span class="tr-price">$120.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-luz-masaje">Detalle</button>
+      <div class="tr-detail" id="det-luz-masaje" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Cuando necesitas cuidar tu piel y además descansar.</dd>
+          <dt>Incluye</dt><dd>Limpieza facial completa, masaje de rostro, cuello y hombros, mascarilla según tu piel y protector solar.</dd>
+          <dt>Resultado</dt><dd>Piel limpia y tú relajada. Es el que más regalan para cumpleaños.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $430.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Limpieza + masaje relajante">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Facial luminosidad con vitamina C</h4><span class="tr-time">75 min</span></div>
+      <span class="tr-price">$120.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-luz-vitc">Detalle</button>
+      <div class="tr-detail" id="det-luz-vitc" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Piel apagada, grisácea o con manchas superficiales.</dd>
+          <dt>Incluye</dt><dd>Limpieza, exfoliación, ampolla de vitamina C con aparatología, mascarilla, sérum y protector solar.</dd>
+          <dt>Resultado</dt><dd>Piel más luminosa y con tono más parejo desde la primera sesión.</dd>
+        </dl>
+        <p><strong>Paquete de 4 sesiones:</strong> $430.000</p>
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Facial luminosidad con vitamina C">Agendar este tratamiento</button>
+      </div>
+    </li>
+  </ul>
+</div>
+<div class="concern-panel" role="tabpanel" id="panel-mirada" aria-labelledby="tab-mirada" hidden>
+  <div class="cp-intro">
+    <figure class="cp-photo cp-photo-eye" aria-hidden="true"><svg viewBox="0 0 400 360" fill="none"><path class="brow" d="M86 128C140 92 236 84 318 112C326 115 330 121 326 124C246 104 150 108 92 136C84 139 80 132 86 128Z"/><path class="lid" d="M70 200Q200 262 330 200"/><path class="crease" d="M98 176Q200 214 306 172"/><path class="lash" d="M101.2 213.1Q96.5 230.6 83.6 238.8M114.2 217.5Q110.0 237.5 97.0 248.7M127.2 221.3Q124.0 243.9 111.4 258.2M140.2 224.4Q138.6 249.5 126.9 266.8M153.2 227.0Q153.7 254.2 143.5 274.2M166.2 228.9Q157.4 256.4 161.0 280.1M179.2 230.2Q173.2 259.8 179.2 284.1M192.2 230.9Q189.4 261.8 197.9 286.0M205.2 231.0Q205.6 262.3 216.7 285.8M218.2 230.4Q221.8 261.4 235.1 283.4M231.2 229.2Q239.8 264.0 256.9 288.1M244.2 227.4Q255.7 260.1 274.6 281.4M257.2 225.0Q271.0 254.9 291.1 273.2M270.2 222.0Q285.5 248.8 306.3 263.7M283.2 218.3Q299.4 241.9 320.2 253.3M296.2 214.0Q312.7 234.4 332.9 242.5M309.2 209.1Q325.5 226.5 344.7 231.5"/></svg></figure>
+    <h3 class="cp-title">Pestañas que se ven tuyas, solo que mejor.</h3>
+    <p class="cp-text">Diseño cada set según la forma de tu ojo y el estado de tu pestaña natural, para que el resultado se vea bien y tu pestaña siga sana.</p>
+  </div>
+  <ul class="cp-list">
+    <li class="tr">
+      <div class="tr-main"><h4>Lifting de pestañas con tinte</h4><span class="tr-time">60 min</span></div>
+      <span class="tr-price">$70.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-mirada-lifting">Detalle</button>
+      <div class="tr-detail" id="det-mirada-lifting" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Pestañas rectas o hacia abajo que quieres ver más largas sin extensiones.</dd>
+          <dt>Incluye</dt><dd>Limpieza, curvado con moldes de silicona, fijación, tinte y nutrición de la pestaña.</dd>
+          <dt>Resultado</dt><dd>Pestañas curvas y oscuras por 6 a 8 semanas.</dd>
+        </dl>
+        
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Lifting de pestañas con tinte">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Extensiones clásicas</h4><span class="tr-time">2 h</span></div>
+      <span class="tr-price">$110.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-mirada-clasicas">Detalle</button>
+      <div class="tr-detail" id="det-mirada-clasicas" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Primera vez con extensiones o si buscas un efecto natural.</dd>
+          <dt>Incluye</dt><dd>Diseño según la forma de tu ojo, una extensión por pestaña, sellado y guía de cuidado.</dd>
+          <dt>Resultado</dt><dd>Como si usaras pestañina, todos los días. Retoque a las 2 o 3 semanas.</dd>
+        </dl>
+        
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Extensiones clásicas">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Extensiones híbridas</h4><span class="tr-time">2 h</span></div>
+      <span class="tr-price">$125.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-mirada-hibridas">Detalle</button>
+      <div class="tr-detail" id="det-mirada-hibridas" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Quieres más densidad sin perder naturalidad.</dd>
+          <dt>Incluye</dt><dd>Diseño, mezcla de clásicas y abanicos ligeros hechos a mano, sellado y guía de cuidado.</dd>
+          <dt>Resultado</dt><dd>Mirada más llena y con textura.</dd>
+        </dl>
+        
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Extensiones híbridas">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Extensiones de volumen</h4><span class="tr-time">2 h</span></div>
+      <span class="tr-price">$140.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-mirada-volumen">Detalle</button>
+      <div class="tr-detail" id="det-mirada-volumen" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Pestañas naturales escasas o si te gusta una mirada intensa.</dd>
+          <dt>Incluye</dt><dd>Diseño, abanicos ligeros hechos a mano, sellado y guía de cuidado.</dd>
+          <dt>Resultado</dt><dd>Mirada intensa y pareja, sin peso para tu pestaña.</dd>
+        </dl>
+        
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Extensiones de volumen">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Laminado de cejas con diseño</h4><span class="tr-time">60 min</span></div>
+      <span class="tr-price">$65.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-mirada-laminado">Detalle</button>
+      <div class="tr-detail" id="det-mirada-laminado" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Cejas despeinadas, con huecos o que quieres ver más pobladas.</dd>
+          <dt>Incluye</dt><dd>Diseño con pinza, laminado, fijación, tinte opcional y nutrición.</dd>
+          <dt>Resultado</dt><dd>Cejas peinadas y definidas por 4 a 6 semanas.</dd>
+        </dl>
+        
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Laminado de cejas con diseño">Agendar este tratamiento</button>
+      </div>
+    </li>
+    <li class="tr">
+      <div class="tr-main"><h4>Retoque de extensiones</h4><span class="tr-time">75 min</span></div>
+      <span class="tr-price">$65.000</span>
+      <button class="tr-more" type="button" aria-expanded="false" aria-controls="det-mirada-retoque">Detalle</button>
+      <div class="tr-detail" id="det-mirada-retoque" hidden>
+        <dl>
+          <dt>Recomendado para</dt><dd>Hasta 3 semanas después de la aplicación y con al menos 50 % del set.</dd>
+          <dt>Incluye</dt><dd>Limpieza, retiro de extensiones crecidas y relleno.</dd>
+          <dt>Resultado</dt><dd>Tu set como el primer día.</dd>
+        </dl>
+        
+        <button class="btn btn-solid btn-sm" type="button" data-agendar data-servicio="Retoque de extensiones">Agendar este tratamiento</button>
+      </div>
+    </li>
+  </ul>
+</div>
+    <!-- TRATAMIENTOS:FIN -->
+    <p class="concern-note">¿No sabes por dónde empezar? Agenda una <button type="button" class="link-btn" data-agendar data-servicio="Valoración de piel">valoración de piel</button>: 30 minutos, $40.000, y se descuenta si haces el tratamiento ese día.</p>
   </div>
 </section>
 
-<!-- PIEL -->
-<section class="menu" id="piel" aria-labelledby="piel-title">
-  <header class="menu-head">
-    <h2 id="piel-title">Faciales y cosmiatría</h2>
-    <p>Cada facial incluye limpieza, extracción cuando hace falta, aparatología del protocolo, mascarilla y protector solar.</p>
-  </header>
-  <ul class="price-list">
-    <li class="price-row">
-      <div class="pr-name"><h3>Valoración de piel</h3><p>Diagnóstico, revisión de tu rutina y plan de tratamiento. Se descuenta si haces el facial ese mismo día.</p></div>
-      <span class="pr-time">30 min</span><span class="pr-price">$40.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Limpieza facial profunda</h3><p>Exfoliación, vapor, extracción, alta frecuencia e hidratación. Ideal cada 4 a 6 semanas.</p></div>
-      <span class="pr-time">90 min</span><span class="pr-price">$95.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Control de acné</h3><p>Limpieza, extracción cuidadosa, alta frecuencia y activos seborreguladores. Se trabaja por sesiones.</p></div>
-      <span class="pr-time">90 min</span><span class="pr-price">$110.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Hidratación profunda</h3><p>Hidrodermoabrasión y ácido hialurónico para piel opaca, deshidratada o con tirantez.</p></div>
-      <span class="pr-time">90 min</span><span class="pr-price">$140.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Peeling químico suave</h3><p>Para manchas, marcas de acné y textura. Requiere valoración previa y protector solar estricto.</p></div>
-      <span class="pr-time">60 min</span><span class="pr-price">$130.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Facial antiedad con radiofrecuencia</h3><p>Estimula colágeno y mejora la firmeza en rostro y cuello.</p></div>
-      <span class="pr-time">90 min</span><span class="pr-price">$160.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Microagujas (dermapen) con activos</h3><p>Para poros, cicatrices leves y luminosidad. Incluye anestésico tópico.</p></div>
-      <span class="pr-time">90 min</span><span class="pr-price">$180.000</span>
-    </li>
-  </ul>
-</section>
-
-<!-- MIRADA -->
-<section class="menu menu-dark" id="mirada" aria-labelledby="mirada-title">
-  <header class="menu-head">
-    <h2 id="mirada-title">Pestañas y cejas</h2>
-    <p>Trabajo con adhesivo de baja irritación y diseño cada set según la forma de tu ojo. Si es tu primera vez, te recomiendo empezar con clásicas o con lifting.</p>
-  </header>
-  <ul class="price-list">
-    <li class="price-row">
-      <div class="pr-name"><h3>Lifting de pestañas con tinte</h3><p>Curva y color a tu pestaña natural. Dura de 6 a 8 semanas.</p></div>
-      <span class="pr-time">60 min</span><span class="pr-price">$70.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Extensiones clásicas</h3><p>Una extensión por pestaña. Resultado natural, como si usaras pestañina.</p></div>
-      <span class="pr-time">2 h</span><span class="pr-price">$110.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Extensiones híbridas</h3><p>Mezcla de clásicas y abanicos para más densidad sin perder naturalidad.</p></div>
-      <span class="pr-time">2 h</span><span class="pr-price">$125.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Extensiones de volumen</h3><p>Abanicos ligeros hechos a mano. Mirada más intensa y llena.</p></div>
-      <span class="pr-time">2 h</span><span class="pr-price">$140.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Retoque de extensiones</h3><p>Hasta 3 semanas después de la aplicación y con al menos 50 % del set.</p></div>
-      <span class="pr-time">75 min</span><span class="pr-price">$65.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Laminado de cejas con diseño</h3><p>Peinado, fijación y diseño con pinza. Dura de 4 a 6 semanas.</p></div>
-      <span class="pr-time">60 min</span><span class="pr-price">$65.000</span>
-    </li>
-    <li class="price-row">
-      <div class="pr-name"><h3>Retiro de extensiones</h3><p>Con removedor profesional, sin dañar la pestaña natural.</p></div>
-      <span class="pr-time">30 min</span><span class="pr-price">$25.000</span>
-    </li>
-  </ul>
-</section>
-
-<!-- CITA -->
-<section class="cita" id="cita" aria-labelledby="cita-title">
-  <h2 id="cita-title">Así funciona tu cita</h2>
-  <div class="steps" id="steps">
-    <div class="steps-line" aria-hidden="true"><span></span></div>
-    <ol>
-      <li><h3>Eliges día y hora</h3><p>Desde el botón de agendar ves los horarios libres en bloques de 2 horas y dejas tu número de WhatsApp.</p></li>
-      <li><h3>Te confirmo por WhatsApp</h3><p>Reviso la solicitud, te confirmo el horario y te envío la dirección exacta y las indicaciones para llegar.</p></li>
-      <li><h3>Llegas sin maquillaje</h3><p>En faciales, con la piel limpia. En pestañas, sin pestañina y sin lentes de contacto.</p></li>
-      <li><h3>Seguimiento</h3><p>Al día siguiente te escribo para saber cómo reaccionó tu piel y resolver dudas de cuidado en casa.</p></li>
-    </ol>
+<!-- UNA SESIÓN DE CERCA: secuencia controlada por el scroll -->
+<section class="sesion" id="sesion" aria-labelledby="sesion-title">
+  <div class="sesion-pin">
+    <div class="sesion-copy">
+      <h2 id="sesion-title">Una sesión, de cerca.</h2>
+      <ol class="sesion-steps">
+        <li class="is-on"><h3>Masaje facial</h3><p>Activa la circulación y prepara la piel para recibir los activos.</p></li>
+        <li><h3>Cuello y hombros</h3><p>Ahí se acumula la tensión del día. Se trabaja dentro de la misma sesión.</p></li>
+        <li><h3>Mascarilla según tu piel</h3><p>Arcilla, hidratante o calmante: se elige después de la valoración, no al azar.</p></li>
+        <li><h3>Aplicación precisa</h3><p>Una capa pareja con brocha, lejos de ojos y labios, mientras descansas.</p></li>
+      </ol>
+    </div>
+    <div class="sesion-media">
+      <canvas id="seq" width="600" height="800" aria-label="Video de una sesión facial: masaje, mascarilla y aplicación con brocha" role="img"></canvas>
+      <img class="seq-poster" src="img/manos.webp" alt="" aria-hidden="true">
+      <div class="seq-bar" aria-hidden="true"><span></span></div>
+    </div>
   </div>
 </section>
 
-<!-- PREGUNTAS -->
-<section class="faq" id="preguntas" aria-labelledby="faq-title">
-  <h2 id="faq-title">Preguntas frecuentes</h2>
-  <div class="faq-list">
-    <details>
-      <summary>¿Por qué no publican la dirección?</summary>
-      <p>Atiendo con cita previa y una clienta a la vez. Por seguridad y para cuidar tu tiempo, la dirección se envía por WhatsApp cuando la cita queda confirmada.</p>
-    </details>
-    <details>
-      <summary>¿Cómo pago?</summary>
-      <p>En efectivo, Nequi o transferencia al terminar la sesión. Para extensiones de pestañas se puede pedir un abono para separar el horario.</p>
-    </details>
-    <details>
-      <summary>¿Puedo cambiar o cancelar mi cita?</summary>
-      <p>Sí. Avísame por WhatsApp con al menos 24 horas de anticipación y buscamos otro horario.</p>
-    </details>
-    <details>
-      <summary>¿Cada cuánto debo hacerme un facial?</summary>
-      <p>Depende de tu piel. Como referencia, una limpieza cada 4 a 6 semanas. En acné o manchas se trabaja por protocolo y lo definimos en la valoración.</p>
-    </details>
-    <details>
-      <summary>¿Las extensiones dañan mi pestaña natural?</summary>
-      <p>Bien aplicadas y con el peso correcto, no. Elijo el grosor y largo según tu pestaña y te explico cómo lavarlas y cuidarlas.</p>
-    </details>
+<!-- SOBRE ANA -->
+<section class="ana" id="ana" aria-labelledby="ana-title">
+  <figure class="ana-photo">
+    <img src="img/cabina.webp" alt="Cabina de AM Skin Health con camilla y luz de aro" loading="lazy" width="900" height="1200">
+  </figure>
+  <div class="ana-copy">
+    <h2 id="ana-title">Soy Ana. Trato tu piel como la trataría si fuera mía.</h2>
+    <p>Soy cosmetóloga y cosmiatra, y me especializo en tratamientos faciales. Atiendo con cita y una clienta a la vez, así que la sesión es solo tuya: sin afanes y sin ruido.</p>
+    <p>Antes de tocar tu piel la reviso, te explico qué vamos a hacer y por qué, y te dejo una rutina sencilla para casa. Si un tratamiento no te conviene, te lo digo.</p>
+    <dl class="ana-facts">
+      <div><dt>Horario</dt><dd>Lunes a sábado, de 8:00 a 12:00 y de 2:00 a 6:00 p. m.</dd></div>
+      <div><dt>Citas</dt><dd>Bloques de 2 horas. Puedes cambiarla avisando con 24 horas.</dd></div>
+      <div><dt>Dirección</dt><dd>En Tunja. Te la envío por WhatsApp cuando confirmo tu cita.</dd></div>
+    </dl>
   </div>
 </section>
 
 <!-- CIERRE -->
 <section class="cierre" aria-labelledby="cierre-title">
   <h2 id="cierre-title">Separa tu espacio.</h2>
-  <p>Los horarios son de 8:00 a 12:00 y de 2:00 a 6:00 p. m., de lunes a sábado.</p>
+  <p>Eliges el día y la hora, me dejas tu WhatsApp y yo te confirmo.</p>
   <div class="cierre-actions">
-    <button class="btn btn-solid btn-lg" type="button" data-agendar>Ver horarios disponibles</button>
+    <button class="btn btn-light btn-lg" type="button" data-agendar>Ver horarios disponibles</button>
     <a class="btn btn-line-light" href="#" data-wa>Escribir por WhatsApp</a>
   </div>
 </section>
@@ -233,7 +426,7 @@
 
 <footer class="footer">
   <a class="logo logo-light" href="#inicio">AM <em>Skin Health</em></a>
-  <p class="footer-place">Cosmetología, cosmiatría y pestañas<br>Tunja, Boyacá</p>
+  <p class="footer-place">Ana Meraz · Cosmetóloga y cosmiatra<br>Tunja, Boyacá</p>
   <ul class="social" aria-label="Redes sociales">
     <li><a href="#" data-wa aria-label="WhatsApp">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>

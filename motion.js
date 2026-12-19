@@ -1,60 +1,35 @@
-/* Movimiento: una sola pieza protagonista (el ojo que se dibuja en el hero)
-   y detalles sutiles en el resto. Se apaga con prefers-reduced-motion. */
+/* Movimiento. La pieza protagonista es la sesión que avanza con el scroll (main.js).
+   Aquí solo va la entrada del hero y dos detalles sutiles. Se apaga con prefers-reduced-motion. */
 (() => {
   "use strict";
   if (!window.gsap || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const { gsap } = window;
   gsap.registerPlugin(ScrollTrigger, SplitText);
+  const movil = matchMedia("(max-width:640px)").matches;
 
-  /* ---------- Hero ---------- */
-  const lid = document.querySelector(".eye .lid");
-  const crease = document.querySelector(".eye .crease");
-  const lashes = gsap.utils.toArray(".eye .lash");
-  [lid, crease, ...lashes].forEach(p => {
-    const len = p.getTotalLength();
-    p.style.strokeDasharray = len;
-    p.style.strokeDashoffset = len;
-  });
-
-  const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+  /* ---------- Hero: la palabra sube letra por letra y la foto se descubre ---------- */
   document.fonts.ready.then(() => {
-    const split = new SplitText("#hero-title", { type: "lines", linesClass: "line" });
-    split.lines.forEach(l => { const w = document.createElement("span"); w.style.cssText = "display:block;overflow:hidden;padding-bottom:.18em;margin-bottom:-.18em"; l.parentNode.insertBefore(w, l); w.append(l); });
-    tl.from(".arch", { clipPath: "inset(100% 0 0 0 round 999px 999px 18px 18px)", duration: 1.3, ease: "power4.inOut" }, 0)
-      .from(split.lines, { yPercent: 110, duration: 1.1, stagger: .09 }, .25)
-      .from([".hero-meta", ".hero-lead", ".hero-actions"], { opacity: 0, y: 14, duration: .9, stagger: .1 }, .6)
-      .to(lid, { strokeDashoffset: 0, duration: 1.1, ease: "power2.inOut" }, .7)
-      .to(crease, { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut" }, .9)
-      .from(".eye .brow", { opacity: 0, duration: 1.2 }, 1)
-      .to(lashes, { strokeDashoffset: 0, duration: .55, stagger: { each: .045, from: "center" }, ease: "power2.out" }, 1.3)
-      .from(".hero-facts > div", { opacity: 0, y: 10, duration: .8, stagger: .08 }, 1.2);
+    const words = gsap.utils.toArray(".hw");
+    words.forEach(w => { w.style.overflow = "hidden"; w.style.paddingBottom = ".08em"; });
+    const split = new SplitText(words, { type: "chars" });
+    gsap.timeline({ defaults: { ease: "power4.out" } })
+      .from(".hero-photo", { clipPath: "inset(100% 0% 0% 0% round 999px 999px 16px 16px)", duration: 1.4, ease: "power4.inOut" }, 0)
+      .from(".hero-photo img", { scale: 1.25, duration: 1.8, ease: "power3.out" }, 0)
+      .from(split.chars, { yPercent: 105, duration: 1.1, stagger: .035 }, .35)
+      .from([".hero-corner", ".hero-foot"], { opacity: 0, y: 12, duration: .9, stagger: .08 }, .9);
   });
 
-  // Al bajar, el ojo sube un poco más lento que el arco (profundidad suave)
-  gsap.to(".eye", { yPercent: -10, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
-  gsap.to(".arch", { yPercent: 6, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
-
-  /* ---------- Foto de enfoque: se descubre con el scroll ---------- */
-  gsap.fromTo("[data-reveal-arch]",
-    { clipPath: "inset(35% 0 0 0 round 999px 999px 14px 14px)" },
-    { clipPath: "inset(0% 0 0 0 round 999px 999px 14px 14px)", ease: "none",
-      scrollTrigger: { trigger: ".enfoque", start: "top 85%", end: "center 55%", scrub: true } });
-
-  /* ---------- Listas de precios: la línea de cada fila se traza ---------- */
-  gsap.utils.toArray(".price-list").forEach(list => {
-    const rows = list.querySelectorAll(".price-row");
-    gsap.set(rows, { "--line": 0 });
-    ScrollTrigger.batch(rows, {
-      start: "top 88%",
-      once: true,
-      onEnter: batch => gsap.to(batch, { "--line": 1, duration: 1, ease: "power2.inOut", stagger: .08 })
-    });
-  });
-
-  /* ---------- Pasos de la cita: la línea avanza con el scroll ---------- */
-  const stepsLine = document.querySelector(".steps-line span");
-  if (stepsLine && getComputedStyle(stepsLine.parentNode).display !== "none") {
-    gsap.fromTo(stepsLine, { "--p": 0 }, { "--p": 1, ease: "none",
-      scrollTrigger: { trigger: "#steps", start: "top 80%", end: "bottom 60%", scrub: true } });
+  // Al bajar, las palabras se separan y la foto se acerca un poco
+  if (!movil) {
+    const st = { trigger: ".hero", start: "top top", end: "bottom top", scrub: true };
+    gsap.to(".hw-1", { xPercent: -14, ease: "none", scrollTrigger: st });
+    gsap.to(".hw-2", { xPercent: 10, ease: "none", scrollTrigger: st });
+    gsap.to(".hero-photo img", { scale: 1.12, ease: "none", scrollTrigger: st });
   }
+
+  /* ---------- Foto de la cabina: se descubre de abajo hacia arriba ---------- */
+  gsap.fromTo(".ana-photo",
+    { clipPath: "inset(30% 0% 0% 0% round 16px)" },
+    { clipPath: "inset(0% 0% 0% 0% round 16px)", ease: "none",
+      scrollTrigger: { trigger: ".ana", start: "top 90%", end: "center 60%", scrub: true } });
 })();
